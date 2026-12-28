@@ -1,0 +1,199 @@
+:root {
+  --cyber-bg: #0b0f19;
+  --cyber-panel: #131a2a;
+  --cyber-panel-hover: #182238;
+  --cyber-cyan: #00e5ff;
+  --cyber-purple: #a855f7;
+  --cyber-pink: #f43f5e;
+  --cyber-text: #e2e8f0;
+  --cyber-muted: #94a3b8;
+  --cyber-border: #23304d;
+}
+
+html, body {
+  background-color: var(--cyber-bg);
+  color: var(--cyber-text);
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  line-height: 1.75;
+}
+
+.cyber-topbar {
+  background: rgba(11, 15, 25, 0.9);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--cyber-border);
+  padding: 0.8rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+
+.cyber-logo {
+  font-weight: 900;
+  font-size: 1.35rem;
+  color: #ffffff;
+  letter-spacing: 1px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.cyber-logo span {
+  color: var(--cyber-cyan);
+}
+
+.cyber-nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.cyber-nav-links a {
+  color: var(--cyber-muted);
+  font-weight: 600;
+  padding: 0.4rem 0.95rem;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.cyber-nav-links a:hover,
+.cyber-nav-links a.is-current {
+  color: var(--cyber-cyan);
+  background: rgba(0, 229, 255, 0.08);
+  border-color: rgba(0, 229, 255, 0.3);
+}
+
+.cyber-hero {
+  background:
+    radial-gradient(circle at 80% 20%, rgba(168, 85, 247, 0.22), transparent 45%),
+    radial-gradient(circle at 15% 60%, rgba(0, 229, 255, 0.16), transparent 45%),
+    linear-gradient(180deg, #0d1324 0%, #0b0f19 100%);
+  border-bottom: 1px solid var(--cyber-border);
+  padding: 4.5rem 1.5rem;
+}
+
+.cyber-chip {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: var(--cyber-cyan);
+  background: rgba(0, 229, 255, 0.1);
+  border: 1px solid rgba(0, 229, 255, 0.35);
+  padding: 0.3rem 0.85rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.neon-cta-button {
+  display: inline-block;
+  background: linear-gradient(90deg, #00c6ff 0%, #7c3aed 55%, #f43f5e 100%);
+  color: #ffffff !important;
+  font-weight: 800;
+  font-size: 1.28rem;
+  letter-spacing: 1.2px;
+  padding: 1rem 2.75rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 0 28px rgba(0, 229, 255, 0.4), 0 0 50px rgba(124, 58, 237, 0.28);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.neon-cta-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 36px rgba(0, 229, 255, 0.65), 0 0 65px rgba(244, 63, 94, 0.4);
+}
+
+.cyber-box {
+  background-color: var(--cyber-panel);
+  border: 1px solid var(--cyber-border);
+  border-radius: 12px;
+  overflow: hidden;
+  height: 100%;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.cyber-box:hover {
+  border-color: var(--cyber-cyan);
+  transform: translateY(-4px);
+}
+
+.cyber-box-body {
+  padding: 1.4rem;
+}
+
+.cyber-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  color: #d8b4fe;
+  background: rgba(168, 85, 247, 0.14);
+  border: 1px solid rgba(168, 85, 247, 0.35);
+  padding: 0.15rem 0.55rem;
+  border-radius: 4px;
+  margin-right: 0.35rem;
+  margin-bottom: 0.35rem;
+}
+
+.rating-meter {
+  font-family: Consolas, Monaco, monospace;
+  color: var(--cyber-cyan);
+  font-weight: 800;
+  font-size: 0.95rem;
+}
+
+.cyber-section-title {
+  color: #ffffff;
+  font-weight: 800;
+  border-left: 4px solid var(--cyber-cyan);
+  padding-left: 0.85rem;
+}
+
+.cyber-table {
+  width: 100%;
+  background-color: var(--cyber-panel) !important;
+  color: var(--cyber-text) !important;
+  border: 1px solid var(--cyber-border);
+}
+
+.cyber-table th {
+  color: var(--cyber-cyan) !important;
+  background-color: #0f1524 !important;
+  border-color: var(--cyber-border) !important;
+}
+
+.cyber-table td {
+  border-color: var(--cyber-border) !important;
+  color: var(--cyber-text) !important;
+}
+
+.cyber-accordion {
+  background: var(--cyber-panel);
+  border: 1px solid var(--cyber-border);
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.85rem;
+}
+
+.cyber-accordion summary {
+  font-weight: 700;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.cyber-accordion[open] summary {
+  color: var(--cyber-cyan);
+  margin-bottom: 0.6rem;
+}
+
+.cyber-footer {
+  background-color: #070a12;
+  border-top: 1px solid var(--cyber-border);
+  padding: 3rem 1.5rem;
+  color: var(--cyber-muted);
+  margin-top: 4rem;
+}
+
+.cyber-footer a {
+  color: var(--cyber-cyan);
+}

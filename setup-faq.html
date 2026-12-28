@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galgame环境排障FAQ：高分屏超分、转区防乱码与存档导入清单 | 星轨次元库</title>
+  <meta name="description" content="硬核Galgame玩家必备技术手册：解决Win10/Win11运行汉化Galgame闪退、字库缺字方块、Magpie无损放大画质调优及跨设备存档同步方法。">
+  <meta name="keywords" content="galgame闪退解决,Win11玩galgame,Magpie放大galgame,galgame全CG存档位置,galgame字体设置">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Galgame环境排障与画质优化FAQ - 星轨次元库">
+  <meta property="og:description" content="针对Win10/Win11系统的视觉小说兼容性排障与Anime4K超分画质增强指南。">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bulma/1.0.2/css/bulma.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "如何在2K或4K屏幕上让720P老Galgame呈现锐利高清画质？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "将游戏设为窗口模式运行，开启开源工具 Magpie 并选择 Anime4K_Upscale_Denoise 着色器按快捷键缩放，即可获得边缘锐利、色彩通透的全屏高清画面。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "为什么部分汉化Galgame文字显示为重叠或半角方块？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "请在游戏内的文字设置（Config - Text/Font）中将默认日文字体切换为黑体、微软雅黑或汉化补丁附带的专用SimHei/圆体即可恢复正常排版。"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="cyber-topbar">
+    <div class="container is-flex is-flex-wrap-wrap is-justify-content-space-between is-align-items-center px-4">
+      <a href="index.html" class="cyber-logo">星轨<span>次元库</span></a>
+      <nav class="cyber-nav-links" aria-label="站点主菜单">
+        <a href="index.html">总库首页</a>
+        <a href="hall-of-fame.html">殿堂评鉴室</a>
+        <a href="new-releases.html">近年新作榜</a>
+        <a href="setup-faq.html" class="is-current">极客排障FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <nav class="breadcrumb is-small mb-4" aria-label="面包屑">
+        <ul>
+          <li><a href="index.html" class="has-text-info">总库首页</a></li>
+          <li class="is-active"><a href="#" aria-current="page" class="has-text-grey-light">极客排障FAQ</a></li>
+        </ul>
+      </nav>
+
+      <h1 class="title is-2 has-text-white mb-3">极客排障手册：Win10 / Win11 畅玩与画质增强方案</h1>
+      <p class="subtitle is-6 mb-5" style="color:#94a3b8;">
+        汇总视觉小说运行过程中 99% 的高频技术问题解决方案，让经典老作在现代新硬件上焕发新生。
+      </p>
+
+      <div class="cyber-box p-5 mb-4">
+        <h2 class="title is-4 has-text-white mb-3">01. 老游戏画质无损升级：Magpie + Anime4K 超分</h2>
+        <p style="color:#cbd5e1;">
+          早期经典如《Ever17》《Fate/stay night》或初代《白色相簿2》原生分辨率多为 800×600 或 1280×720，直接全屏会出现明显锯齿。推荐采用窗口化启动游戏，随后运行免费开源软件 <strong>Magpie</strong>，缩放模式选为 <code>Anime4K</code> 或 <code>FSRCNNX</code>，按下 <code>Win + Shift + A</code> 即可实时渲染出媲美高清重制版的细腻立绘线条。
+        </p>
+      </div>
+
+      <div class="cyber-box p-5 mb-4">
+        <h2 class="title is-4 has-text-white mb-3">02. 对话框文字缺字、方块或竖排错位修复</h2>
+        <p style="color:#cbd5e1;">
+          若进入正文后发现部分汉字变成空白或间距异常，通常是当前默认调用了不含简体字库的日文字体（如 MS Gothic）。只需打开游戏内 <code>Config / 环境设定</code>，在字体下拉框中改为 <strong>微软雅黑、黑体或汉化组内置专用字体</strong>，即可立即恢复工整显示。
+        </p>
+      </div>
+
+      <div class="cyber-box p-5 mb-4">
+        <h2 class="title is-4 has-text-white mb-3">03. 常见运行库与防误杀检查清单</h2>
+        <ul style="color:#94a3b8; list-style: disc; padding-left: 1.4rem;">
+          <li class="mb-2">确保系统已安装 <strong>DirectX End-User Runtimes (June 2010)</strong> 与 <strong>VC++ 2005–2022 合集</strong>，可根治提示缺少 <code>d3dx9_43.dll</code> 或 <code>msvcr120.dll</code> 的报错。</li>
+          <li class="mb-2">分卷压缩包请确认各分卷体积完整且密码输入无首尾空格，使用 7-Zip 解压至不含特殊颜文字的纯英文文件夹。</li>
+          <li>若汉化启动器如 <code>game_chs.exe</code> 解压后消失，请在 Windows 安全中心历史记录中点击“还原并允许在设备上运行”。</li>
+        </ul>
+      </div>
+
+      <div class="mt-5">
+        <a href="index.html#portal-hub" class="button is-info">← 返回总库首页查看热门推荐</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="cyber-footer has-text-centered is-size-7">
+    <p class="mb-2"><a href="index.html">总库首页</a> | <a href="hall-of-fame.html">殿堂评鉴室</a> | <a href="new-releases.html">近年新作榜</a> | <a href="setup-faq.html">极客排障FAQ</a></p>
+    <p>© 星轨次元库 · 视觉小说推荐索引站</p>
+  </footer>
+</body>
+</html>
